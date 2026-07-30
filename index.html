@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forno Rosso — Wood-Fired Pizzeria in Bengaluru</title>
+  <meta name="description" content="Forno Rosso is a wood-fired Neapolitan pizzeria in Bengaluru serving hand-stretched pizza, fresh antipasti, and dolci baked in a 900°F oven since 2014.">
+
+  <!-- Favicon: inline SVG flame mark, no external asset needed -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231B1815'/%3E%3Cpath d='M50 15c8 14-6 18-6 30 0 9 7 14 14 14 9 0 16-7 16-17 0-9-6-15-6-15s3 9-3 12c3-8-2-15-8-19 1 7-3 10-3 10s-3-8 1-15c-6 3-9 8-9 12 0 3 1 5 3 7-8-2-13-9-13-18 0-6 5-16 14-21z' fill='%23C1440E'/%3E%3C/svg%3E">
+
+  <!-- Fonts: Fraunces (display, characterful serif) + Work Sans (body) + IBM Plex Mono (menu prices, labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS (used for the carousel component only; visual overrides in styles.css) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="logo" aria-label="Forno Rosso — home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 15c8 14-6 18-6 30 0 9 7 14 14 14 9 0 16-7 16-17 0-9-6-15-6-15s3 9-3 12c3-8-2-15-8-19 1 7-3 10-3 10s-3-8 1-15c-6 3-9 8-9 12 0 3 1 5 3 7-8-2-13-9-13-18 0-6 5-16 14-21z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">Forno<em>Rosso</em></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list" id="primaryNav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#kitchen">Kitchen</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#find-us">Find Us</a></li>
+          <li><a href="#find-us" class="nav-cta">Reserve a Table</a></li>
+        </ul>
+      </nav>
+
+      <ul class="social-icons" aria-label="Forno Rosso on social media">
+        <li>
+          <a href="https://instagram.com" aria-label="Forno Rosso on Instagram" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://facebook.com" aria-label="Forno Rosso on Facebook" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 8.5h2.5V5H14c-2.2 0-4 1.8-4 4v2H8v3.5h2V21h3.5v-6.5H16l.5-3.5h-3V9c0-.5.5-1 1.5-1z" fill="currentColor"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/919876543210" aria-label="Message Forno Rosso on WhatsApp" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.8-1.2A9 9 0 1 0 12 3Z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.7c.3-1 1.1-1 1.5-.9.3 0 .6 0 .8.5l.7 1.6c.1.3 0 .6-.2.8l-.5.6c-.2.2-.2.4 0 .7.5.9 1.7 2 2.6 2.4.3.1.5.1.7-.1l.6-.6c.2-.2.5-.3.8-.1l1.5.8c.4.2.5.5.4.8-.3 1-1.4 1.7-2.4 1.6-1.9-.1-4.6-1.3-6.2-3.4-1-1.3-1.6-2.9-1.3-4.7Z" fill="currentColor"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============ HERO / MAIN BANNER ============ -->
+    <section class="hero" aria-label="Welcome">
+      <div class="hero-media" role="img" aria-label="Wood-fired pizza sliding out of a glowing brick oven"></div>
+      <div class="hero-scrim"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Wood-Fired Since 2014 · Bengaluru</p>
+        <h1>Pizza baked where<br><span>the fire lives.</span></h1>
+        <p class="hero-sub">Hand-stretched dough, San Marzano tomatoes, and a 900°F oven built by hand. No shortcuts, no freezer, no compromise.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">See the Menu</a>
+          <a href="#find-us" class="btn btn-ghost">Reserve a Table</a>
+        </div>
+      </div>
+      <div class="hero-crust" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ ABOUT US ============ -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="section-inner about-grid">
+        <div class="about-copy">
+          <p class="eyebrow eyebrow-dark">Our Story</p>
+          <h2 id="about-heading">A wood-fired oven,<br>one family, since 2014.</h2>
+          <p>Forno Rosso started as a single brick oven in a Bengaluru garage, built by hand over three weekends by our founder, Marco, and his father-in-law. Eleven years later, that same oven — repaired, re-mortared, and never replaced — still bakes every pizza we serve.</p>
+          <p>We mill our own semolina blend, let every dough ball rest for 48 hours, and buy tomatoes from a single San Marzano cooperative. It's a slower way to run a kitchen, but it's the only way we know how to make a pizza worth the wait.</p>
+          <ul class="about-stats">
+            <li><strong>900°F</strong><span>Oven temperature</span></li>
+            <li><strong>48 hrs</strong><span>Dough fermentation</span></li>
+            <li><strong>11</strong><span>Years, one oven</span></li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://picsum.photos/seed/forno-founder/900/1100" alt="Forno Rosso's founder Marco stretching pizza dough by hand at the kitchen counter" loading="lazy" width="900" height="1100">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu" id="menu" aria-labelledby="menu-heading">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">La Carta</p>
+          <h2 id="menu-heading">The Menu</h2>
+          <p class="section-lede">Every pizza is fired for ninety seconds at 900°F. Everything else is made that morning, in-house.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-category">
+            <h3>Antipasti</h3>
+            <ul class="menu-list">
+              <li><span class="menu-item-name">Bruschetta al Pomodoro</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹320</span><span class="menu-desc">Charred sourdough, heirloom tomato, basil oil</span></li>
+              <li><span class="menu-item-name">Burrata e Prosciutto</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹590</span><span class="menu-desc">Pugliese burrata, 18-month prosciutto, fig</span></li>
+              <li><span class="menu-item-name">Arancini di Riso</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹380</span><span class="menu-desc">Saffron risotto, fontina, tomato conserva</span></li>
+              <li><span class="menu-item-name">Calamari Fritti</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹450</span><span class="menu-desc">Semolina-dusted, lemon, calabrian aioli</span></li>
+            </ul>
+          </article>
+
+          <article class="menu-category menu-category-featured">
+            <h3>Pizze Rosse <span class="menu-sub">Red base</span></h3>
+            <ul class="menu-list">
+              <li><span class="menu-item-name">Margherita DOC</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹520</span><span class="menu-desc">San Marzano, fior di latte, basil</span></li>
+              <li><span class="menu-item-name">Diavola</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹610</span><span class="menu-desc">Spicy salami, chili honey, oregano</span></li>
+              <li><span class="menu-item-name">Capricciosa</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹650</span><span class="menu-desc">Artichoke, mushroom, olive, egg</span></li>
+              <li><span class="menu-item-name">Quattro Formaggi</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹630</span><span class="menu-desc">Fontina, gorgonzola, parmesan, mozzarella</span></li>
+              <li><span class="menu-item-name">Marinara</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹430</span><span class="menu-desc">Garlic, oregano, San Marzano — no cheese</span></li>
+            </ul>
+          </article>
+
+          <article class="menu-category">
+            <h3>Pizze Bianche <span class="menu-sub">White base</span></h3>
+            <ul class="menu-list">
+              <li><span class="menu-item-name">Tartufo Bianco</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹780</span><span class="menu-desc">Truffle cream, wild mushroom, taleggio</span></li>
+              <li><span class="menu-item-name">Prosciutto e Rucola</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹640</span><span class="menu-desc">Mozzarella, rocket, shaved parmesan</span></li>
+              <li><span class="menu-item-name">Quattro Stagioni</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹660</span><span class="menu-desc">Four seasons, four quadrants, one pizza</span></li>
+            </ul>
+          </article>
+
+          <article class="menu-category">
+            <h3>Dolci</h3>
+            <ul class="menu-list">
+              <li><span class="menu-item-name">Tiramisu</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹340</span><span class="menu-desc">Espresso-soaked, mascarpone, cocoa</span></li>
+              <li><span class="menu-item-name">Panna Cotta</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹310</span><span class="menu-desc">Vanilla bean, roasted fig compote</span></li>
+              <li><span class="menu-item-name">Cannoli Siciliani</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">₹350</span><span class="menu-desc">Ricotta, candied orange, pistachio</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAROUSEL (Bootstrap) ============ -->
+    <section class="kitchen" id="kitchen" aria-labelledby="kitchen-heading">
+      <div class="section-inner">
+        <div class="section-heading section-heading-light">
+          <p class="eyebrow">From the Kitchen</p>
+          <h2 id="kitchen-heading">Inside the Oven Room</h2>
+        </div>
+      </div>
+
+      <div id="fornoCarousel" class="carousel slide" data-bs-ride="carousel" aria-label="Photos from inside the Forno Rosso kitchen">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#fornoCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1: the oven"></button>
+          <button type="button" data-bs-target="#fornoCarousel" data-bs-slide-to="1" aria-label="Slide 2: stretching dough"></button>
+          <button type="button" data-bs-target="#fornoCarousel" data-bs-slide-to="2" aria-label="Slide 3: the dining room"></button>
+          <button type="button" data-bs-target="#fornoCarousel" data-bs-slide-to="3" aria-label="Slide 4: a finished pizza"></button>
+          <button type="button" data-bs-target="#fornoCarousel" data-bs-slide-to="4" aria-label="Slide 5: dessert plating"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://picsum.photos/seed/forno-oven/1600/800" class="d-block w-100" alt="Flames inside Forno Rosso's hand-built brick oven" loading="lazy">
+            <div class="carousel-caption">
+              <h3>The Oven</h3><p>Built by hand in 2014. Still the only one we've ever used.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/seed/forno-dough/1600/800" class="d-block w-100" alt="A chef stretching pizza dough by hand at Forno Rosso" loading="lazy">
+            <div class="carousel-caption">
+              <h3>The Dough</h3><p>48 hours of cold fermentation, stretched fresh for every order.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/seed/forno-dining/1600/800" class="d-block w-100" alt="The warmly lit dining room at Forno Rosso" loading="lazy">
+            <div class="carousel-caption">
+              <h3>The Dining Room</h3><p>Communal tables, low light, and the smell of woodsmoke.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/seed/forno-pizza/1600/800" class="d-block w-100" alt="A finished Margherita pizza fresh from the oven" loading="lazy">
+            <div class="carousel-caption">
+              <h3>Ninety Seconds</h3><p>That's all it takes at 900°F. Blistered, never burnt.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/seed/forno-dessert/1600/800" class="d-block w-100" alt="Tiramisu being plated in the Forno Rosso kitchen" loading="lazy">
+            <div class="carousel-caption">
+              <h3>Dolci</h3><p>Made fresh each morning, never shipped in.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#fornoCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous slide</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#fornoCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next slide</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2 id="gallery-heading">A Few Good Nights</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="g-item g-tall"><img src="https://picsum.photos/seed/forno-g1/700/1000" alt="Close-up of a wood-fired Margherita pizza with charred crust" loading="lazy"></figure>
+          <figure class="g-item"><img src="https://picsum.photos/seed/forno-g2/700/700" alt="Chef sliding a pizza into the oven on a wooden peel" loading="lazy"></figure>
+          <figure class="g-item"><img src="https://picsum.photos/seed/forno-g3/700/700" alt="Fresh basil and San Marzano tomatoes on a prep counter" loading="lazy"></figure>
+          <figure class="g-item g-wide"><img src="https://picsum.photos/seed/forno-g4/1000/700" alt="Guests sharing pizza at a communal table" loading="lazy"></figure>
+          <figure class="g-item"><img src="https://picsum.photos/seed/forno-g5/700/700" alt="Glowing embers inside the brick oven at dusk" loading="lazy"></figure>
+          <figure class="g-item g-tall"><img src="https://picsum.photos/seed/forno-g6/700/1000" alt="A glass of Chianti beside a wood-fired pizza" loading="lazy"></figure>
+          <figure class="g-item"><img src="https://picsum.photos/seed/forno-g7/700/700" alt="Tiramisu plated with a dusting of cocoa" loading="lazy"></figure>
+          <figure class="g-item"><img src="https://picsum.photos/seed/forno-g8/700/700" alt="The exterior of Forno Rosso lit up in the evening" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FIND US ============ -->
+    <section class="find-us" id="find-us" aria-labelledby="find-us-heading">
+      <div class="section-inner find-us-flex">
+        <div class="find-us-info">
+          <p class="eyebrow eyebrow-dark">Find Us</p>
+          <h2 id="find-us-heading">Come sit by the oven.</h2>
+
+          <address>
+            <div class="info-row">
+              <span class="info-label">Address</span>
+              <span>24 Church Street, Ashok Nagar<br>Bengaluru, Karnataka 560001</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Phone</span>
+              <span><a href="tel:+919876543210">+91 98765 43210</a></span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Email</span>
+              <span><a href="mailto:hello@fornorosso.example">hello@fornorosso.example</a></span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Hours</span>
+              <span>Tue–Sun, 12:00 – 15:00 &amp; 18:30 – 23:00<br>Closed Mondays</span>
+            </div>
+          </address>
+
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Church+Street+Bengaluru" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+
+        <div class="find-us-map">
+          <iframe
+            title="Map showing the location of Forno Rosso on Church Street, Bengaluru"
+            src="https://maps.google.com/maps?q=Church%20Street%2C%20Bengaluru%2C%20Karnataka&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="section-inner footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo" aria-label="Forno Rosso — home">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M50 15c8 14-6 18-6 30 0 9 7 14 14 14 9 0 16-7 16-17 0-9-6-15-6-15s3 9-3 12c3-8-2-15-8-19 1 7-3 10-3 10s-3-8 1-15c-6 3-9 8-9 12 0 3 1 5 3 7-8-2-13-9-13-18 0-6 5-16 14-21z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="logo-text">Forno<em>Rosso</em></span>
+        </a>
+        <p>Wood-fired pizza, baked slow, served since 2014 on Church Street, Bengaluru.</p>
+        <ul class="social-icons social-icons-footer" aria-label="Forno Rosso on social media">
+          <li><a href="https://instagram.com" aria-label="Forno Rosso on Instagram" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg></a></li>
+          <li><a href="https://facebook.com" aria-label="Forno Rosso on Facebook" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 8.5h2.5V5H14c-2.2 0-4 1.8-4 4v2H8v3.5h2V21h3.5v-6.5H16l.5-3.5h-3V9c0-.5.5-1 1.5-1z" fill="currentColor"/></svg></a></li>
+          <li><a href="https://wa.me/919876543210" aria-label="Message Forno Rosso on WhatsApp" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.8-1.2A9 9 0 1 0 12 3Z" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#kitchen">Kitchen</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#find-us">Find Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-hours">
+        <h3>Hours</h3>
+        <dl>
+          <div><dt>Tue – Sun</dt><dd>12:00–15:00, 18:30–23:00</dd></div>
+          <div><dt>Monday</dt><dd>Closed</dd></div>
+        </dl>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Stay in the Loop</h3>
+        <p>Menu updates and the occasional table for two, on us.</p>
+        <form class="newsletter-form" action="#" method="post">
+          <label for="footer-email" class="visually-hidden-label">Email address</label>
+          <input type="email" id="footer-email" name="email" placeholder="you@example.com" required autocomplete="email">
+          <button type="submit">Sign Up</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Forno Rosso. All rights reserved.</p>
+      <p>Designed &amp; built with care.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
